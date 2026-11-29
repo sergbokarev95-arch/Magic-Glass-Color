@@ -1,0 +1,2 @@
+# Magic Glass Color rules
+Use the latest verified HNT as base. HNT is ZIP with nested ZIP entry icons. Change only the approved package PNG; preserve all other entries byte-for-byte, including transparent_config.xml (transparent=true, highlight=true). Verify package ID against installed apps. Use original artwork where possible, transparent RGBA PNG, no baked glass or residual background. Show preview before packaging. Verify both ZIPs and compare entries. Never claim publication before verification. Update CURRENT_STATE after each build and phone confirmation.
