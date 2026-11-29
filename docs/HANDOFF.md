@@ -1,0 +1,2 @@
+# Resume
+Read docs/AGENTS.md and docs/CURRENT_STATE.md. Obtain exact latest HNT, verify it, then continue one icon at a time. User approves preview then requests packaging. Keep original logo geometry and moderate size. Never change unrelated icons. Main Gosuslugi and biometrics are distinct packages. Retouch package com.advasoft.touchretouch.plus. GitHub repository is public at migration time; do not upload personal app inventory without permission.
