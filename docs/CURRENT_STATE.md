@@ -1,0 +1,2 @@
+# Current state
+2026-11-29: latest candidate Magic_Glass_Color_Retouch_ONLY.hnt, following Wallcraft and Google Translate. Retouch phone confirmation pending. Prior conversation reports 685 inner entries. Binary not yet uploaded to GitHub; do not use older GitHub releases as current baseline. Obtain exact latest HNT from user or project files before editing. Recent fixes include Spotify alpha, Yandex Maps, main Gosuslugi, Tax FL, Google Translate, Wallcraft, Retouch.
